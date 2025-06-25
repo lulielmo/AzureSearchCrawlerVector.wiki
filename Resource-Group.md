@@ -1,0 +1,1 @@
+Create a Resource Group in a suitable Azure Subscription. This resource group will contain the two needed azure services. Pick a location for the resource group and add any tags that your organization work with regarding documentation and cost handling.
